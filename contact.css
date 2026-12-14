@@ -1,0 +1,538 @@
+
+@charset "utf-8";
+
+
+/* 基本設定 */
+
+.contact-page {
+    background-color: #f1ece8;
+    color: #263900;
+    font-family: "Kaisei Decol", serif;
+}
+
+.contact-page * {
+    box-sizing: border-box;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+    font-family: "Hina Mincho", serif;
+    font-weight: 400;
+}
+
+.contact-page img {
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
+.contact-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-page button,
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    font-family: inherit;
+}
+
+
+
+
+/* メイン */
+
+.contact-main {
+    padding: 110px 40px 180px;
+}
+
+.contact-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* ページタイトル */
+
+.contact-heading {
+    padding: 100px 0 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-heading h1 {
+    writing-mode: vertical-rl;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 2;
+}
+
+
+/* フォーム外枠 */
+
+.contact-form-wrap {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 105px;
+    border: 1px solid #77746f;
+}
+
+
+/* フォーム共通 */
+
+.contact-form {
+    width: 100%;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+
+/* ラベル */
+
+.form-group > label,
+.form-group legend {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    color: #262626;
+}
+
+.required {
+    color: #a65b4b;
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+
+/* 入力欄 */
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+
+    background-color: transparent;
+    border: 1px solid #77746f;
+    border-radius: 0;
+
+    color: #262626;
+    font-size: 16px;
+    outline: none;
+
+    transition: border-color 0.3s;
+}
+
+/* 通常の入力欄 */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select {
+    height: 55px;
+}
+
+/* セレクトボックス */
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select:invalid {
+    color: #88847d;
+}
+
+/* テキストエリア */
+.form-group textarea {
+    height: 240px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+/* フォーカス時 */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #263900;
+}
+
+
+/* 個人・法人 */
+
+.form-type {
+    border: none;
+    padding: 0;
+}
+
+.form-type legend {
+    margin-bottom: 20px;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    padding: 0 30px;
+}
+
+.radio-item {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+
+    cursor: pointer;
+
+    font-size: 16px !important;
+    margin: 0 !important;
+}
+
+
+/* ラジオボタン */
+
+.radio-item input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 18px;
+    height: 18px;
+
+    border: 1px solid #77746f;
+    border-radius: 50%;
+
+    background-color: transparent;
+
+    cursor: pointer;
+    position: relative;
+}
+
+/* 選択時 */
+.radio-item input[type="radio"]:checked {
+    border-color: #263900;
+}
+
+.radio-item input[type="radio"]:checked::after {
+    content: "";
+
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    top: 4px;
+    left: 4px;
+
+    border-radius: 50%;
+    background-color: #263900;
+}
+
+
+/* 送信ボタン */
+
+.form-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+}
+
+.form-submit button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    min-width: 220px;
+    padding: 16px 30px;
+
+    background-color: transparent;
+    color: #263900;
+
+    border: 1px solid #c9c5b7;
+    border-radius: 30px;
+
+    font-size: 16px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.form-submit button:hover {
+    background-color: var(--light);
+}
+
+.form-submit button span {
+    font-size: 18px;
+}
+
+
+/* フッター */
+
+.contact-page .site-footer {
+    background-color: #1e3000;
+    color: #f1ece8;
+
+    padding: 55px 20px 35px;
+    text-align: center;
+}
+
+.contact-page .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-page .footer-logo img {
+    width: 150px;
+    margin-bottom: 25px;
+}
+
+.contact-page .footer-address {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.contact-page .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-page .footer-links a {
+    min-width: 200px;
+    padding: 12px 20px;
+
+    border: 1px solid #d8d4c8;
+    border-radius: 30px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.contact-page .footer-links a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* レスポンシブ対応 */
+
+/* タブレット */
+
+@media screen and (max-width: 1024px) {
+
+    /* メイン */
+    .contact-main {
+        padding: 100px 30px 130px;
+    }
+
+    /* タイトル */
+    .contact-heading {
+        padding: 80px 0 110px;
+    }
+
+    /* フォーム外枠 */
+    .contact-form-wrap {
+        max-width: 800px;
+        padding: 80px 70px;
+    }
+
+}
+
+
+/* スマートフォン */
+
+@media screen and (max-width: 767px) {
+
+
+    /* メイン */
+    .contact-main {
+        padding: 100px 20px 90px;
+    }
+
+    /* タイトル */
+    .contact-heading {
+        padding: 65px 0 70px;
+    }
+
+    .contact-heading h1 {
+        writing-mode: horizontal-tb;
+        font-size: 25px;
+        letter-spacing: 3px;
+        line-height: 1.6;
+    }
+
+    /* フォーム外枠 */
+    .contact-form-wrap {
+        width: 100%;
+        padding: 45px 25px;
+    }
+
+    /* フォーム共通 */
+    .form-group {
+        margin-bottom: 28px;
+    }
+
+    /* ラベル */
+    .form-group > label,
+    .form-group legend {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    /* 入力欄 */
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group select {
+        height: 50px;
+    }
+
+    .form-group textarea {
+        height: 200px;
+    }
+
+    /* 個人・法人 */
+    .form-type legend {
+        margin-bottom: 15px;
+    }
+
+    .radio-group {
+        gap: 45px;
+        padding: 0 15px;
+    }
+
+    .radio-item {
+        gap: 8px;
+        font-size: 14px !important;
+    }
+
+    /* ラジオボタン */
+    .radio-item input[type="radio"] {
+        width: 17px;
+        height: 17px;
+        flex-shrink: 0;
+    }
+
+    .radio-item input[type="radio"]:checked::after {
+        width: 7px;
+        height: 7px;
+        top: 4px;
+        left: 4px;
+    }
+
+    /* 送信ボタン */
+    .form-submit {
+        margin-top: 40px;
+    }
+
+    .form-submit button {
+        min-width: 190px;
+        padding: 14px 25px;
+        font-size: 14px;
+    }
+
+    /* フッター */
+    .contact-page .site-footer {
+        padding: 45px 15px 30px;
+    }
+
+    .contact-page .footer-logo img {
+        width: 125px;
+    }
+
+    .contact-page .footer-address {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .contact-page .footer-links a {
+        min-width: 180px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* 小さいスマートフォン */
+
+@media screen and (max-width: 480px) {
+
+    /* メイン */
+    .contact-main {
+        padding: 90px 15px 70px;
+    }
+
+    /* タイトル */
+    .contact-heading {
+        padding: 55px 0 55px;
+    }
+
+    .contact-heading h1 {
+        font-size: 23px;
+    }
+
+    /* フォーム外枠 */
+    .contact-form-wrap {
+        padding: 35px 18px;
+    }
+
+    /* フォーム共通 */
+    .form-group {
+        margin-bottom: 25px;
+    }
+
+    /* ラベル */
+    .form-group > label,
+    .form-group legend {
+        font-size: 13px;
+    }
+
+    /* 入力欄 */
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group select {
+        height: 48px;
+    }
+
+    .form-group textarea {
+        height: 180px;
+    }
+
+    /* 個人・法人 */
+    .radio-group {
+        gap: 30px;
+        padding: 0 10px;
+    }
+
+    .radio-item {
+        font-size: 13px !important;
+    }
+
+    /* 送信ボタン */
+    .form-submit button {
+        min-width: 170px;
+        padding: 13px 22px;
+        font-size: 13px;
+    }
+
+}

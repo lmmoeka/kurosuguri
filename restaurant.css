@@ -1,0 +1,630 @@
+
+@charset "utf-8";
+
+
+/* 基本設定 */
+
+.restaurant-page {
+    background-color: #f1ece8;
+    color: #263900;
+    font-family: "Kaisei Decol", serif;
+}
+
+.restaurant-page * {
+    box-sizing: border-box;
+}
+
+.restaurant-main {
+    padding-top: 125px;
+}
+
+.restaurant-page h1,
+.restaurant-page h2,
+.restaurant-page h3,
+.restaurant-page p {
+    font-weight: 400;
+}
+
+.restaurant-page h1,
+.restaurant-page h2,
+.restaurant-page h3 {
+    font-family: "Hina Mincho", serif;
+}
+
+.restaurant-page h1 {
+    font-size: 35px;
+    line-height: 1.6;
+    letter-spacing: 3px;
+}
+
+.restaurant-page h2 {
+    font-size: 22px;
+    line-height: 1.8;
+    letter-spacing: 2px;
+}
+
+.restaurant-page h3 {
+    font-size: 18px;
+    line-height: 2;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.restaurant-page p {
+    font-size: 18px;
+    line-height: 2.2;
+    letter-spacing: 1px;
+}
+
+.restaurant-page img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+
+/* メインビジュアル・店舗紹介 */
+
+.restaurant-hero {
+    padding: 100px 0 150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.restaurant-main-title {
+    margin-bottom: 55px;
+    text-align: center;
+}
+
+.restaurant-hero-image {
+    width: 100%;
+    max-width: 770px;
+}
+
+.restaurant-hero-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.8 / 1;
+    object-fit: cover;
+}
+
+.restaurant-introduction {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    text-align: center;
+    line-height: 2.2;
+}
+
+.restaurant-introduction p {
+    margin-bottom: 15px;
+}
+
+.restaurant-introduction p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* お料理 */
+
+.restaurant-dishes {
+    padding: 180px 30px 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 縦書き見出し */
+
+.restaurant-page .vertical-heading {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 1.5;
+
+    margin: 0 auto 85px;
+}
+
+.dishes-content {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.dishes-gallery {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.dish-item {
+    width: calc((100% - 40px) / 3);
+    max-width: 380px;
+}
+
+.dish-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.5 / 1;
+    object-fit: cover;
+}
+
+/* 伝統食材と信州の地酒 */
+
+.restaurant-sake {
+    padding: 120px 30px 0;
+}
+
+.sake-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sake-content h2 {
+    margin-bottom: 30px;
+}
+
+.sake-description p {
+    margin-bottom: 12px;
+}
+
+.sake-description p:last-child {
+    margin-bottom: 0;
+}
+
+.sake-image {
+    width: 100%;
+    max-width: 700px;
+    margin: 55px auto 0;
+}
+
+.sake-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2.2 / 1;
+    object-fit: cover;
+}
+
+
+/* 店舗情報 */
+
+.restaurant-information {
+    padding: 180px 30px 180px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.restaurant-information .vertical-heading {
+    margin-bottom: 90px;
+}
+
+.information-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.information-map {
+    width: 50%;
+    flex-shrink: 0;
+}
+
+.information-map iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.5 / 1;
+    border: 0;
+}
+
+.information-details {
+    width: 50%;
+    padding-left: 20px;
+    flex: 1;
+    padding-top: 5px;
+}
+
+.information-list {
+    width: 100%;
+}
+
+.information-item {
+    display: flex;
+    align-items: flex-start;
+
+    font-size: 18px;
+    line-height: 2;
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+.information-item dt {
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.information-item dd {
+    flex: 1;
+    margin: 0;
+}
+
+.access-description {
+    margin-top: 35px;
+}
+
+.access-description p {
+    margin-bottom: 10px;
+}
+
+.access-description p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* フッター */
+
+.restaurant-page .site-footer {
+    background-color: #1e3000;
+    color: #f1ece8;
+    padding: 55px 20px 35px;
+    text-align: center;
+}
+
+.restaurant-page .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.restaurant-page .footer-logo img {
+    width: 100px;
+    margin-bottom: 25px;
+}
+
+.restaurant-page .footer-address {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.restaurant-page .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.restaurant-page .footer-links a {
+    min-width: 190px;
+    padding: 12px 20px;
+
+    border: 1px solid #d8d4c8;
+    border-radius: 30px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.restaurant-page .footer-links a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* レスポンシブ対応 */
+
+/* タブレット */
+
+@media screen and (max-width: 1024px) {
+
+    /* メインビジュアル */
+    .restaurant-hero {
+        padding: 80px 25px 120px;
+    }
+
+    .restaurant-hero-image {
+        max-width: 700px;
+    }
+
+    .restaurant-introduction {
+        padding: 0 15px;
+    }
+
+    /* お料理 */
+    .restaurant-dishes {
+        padding: 140px 25px 0;
+    }
+
+    .restaurant-page .vertical-heading {
+        margin-bottom: 65px;
+    }
+
+    .dishes-gallery {
+        gap: 15px;
+    }
+
+    /* 地酒 */
+    .restaurant-sake {
+        padding: 100px 25px 0;
+    }
+
+    /* 店舗情報 */
+    .restaurant-information {
+        padding: 140px 25px;
+    }
+
+    .information-inner {
+        gap: 30px;
+    }
+
+    .information-details {
+        padding-left: 0;
+    }
+
+    .information-item {
+        font-size: 16px;
+    }
+
+    .information-item dt {
+        width: 85px;
+    }
+
+    .restaurant-page p {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+}
+
+
+/* スマートフォン */
+
+@media screen and (max-width: 767px) {
+
+    /* メイン */
+    .restaurant-main {
+        padding-top: 90px;
+    }
+
+
+    /* 共通文字サイズ */
+    .restaurant-page h1 {
+        font-size: 27px;
+        line-height: 1.6;
+        letter-spacing: 2px;
+    }
+
+    .restaurant-page h2 {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .restaurant-page h3 {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    .restaurant-page p {
+        font-size: 14px;
+        line-height: 2;
+        letter-spacing: 0.5px;
+    }
+
+    /* メインビジュアル・店舗紹介 */
+    .restaurant-hero {
+        padding: 60px 20px 85px;
+    }
+
+    .restaurant-main-title {
+        margin-bottom: 30px;
+    }
+
+    .restaurant-hero-image {
+        width: 100%;
+    }
+
+    .restaurant-hero-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .restaurant-introduction {
+        margin-top: 25px;
+        padding: 0;
+    }
+
+    .restaurant-introduction p {
+        margin-bottom: 12px;
+    }
+
+    /* お料理 */
+    .restaurant-dishes {
+        padding: 80px 20px 0;
+    }
+
+    .restaurant-page .vertical-heading {
+        writing-mode: horizontal-tb;
+        text-orientation: mixed;
+        font-size: 24px;
+        letter-spacing: 3px;
+        line-height: 1.6;
+        margin-bottom: 35px;
+    }
+
+    .dishes-content {
+        width: 100%;
+    }
+
+    .dishes-gallery {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .dish-item {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .dish-item img {
+        aspect-ratio: 16 / 10;
+    }
+
+    /* 伝統食材と信州の地酒 */
+    .restaurant-sake {
+        padding: 80px 20px 0;
+    }
+
+    .sake-content h2 {
+        margin-bottom: 20px;
+    }
+
+    .sake-description p {
+        margin-bottom: 10px;
+    }
+
+    .sake-image {
+        margin-top: 30px;
+    }
+
+    .sake-image img {
+        aspect-ratio: 16 / 9;
+    }
+
+    /* 店舗情報 */
+    .restaurant-information {
+        padding: 90px 20px 85px;
+    }
+
+    .restaurant-information .vertical-heading {
+        margin-bottom: 35px;
+    }
+
+    .information-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .information-map {
+        width: 100%;
+    }
+
+    .information-map iframe {
+        aspect-ratio: 4 / 3;
+    }
+
+    .information-details {
+        width: 100%;
+        padding: 0;
+    }
+
+    .information-item {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 10px;
+    }
+
+    .information-item dt {
+        width: 85px;
+        flex-shrink: 0;
+    }
+
+    .access-description {
+        margin-top: 25px;
+    }
+
+    .access-description p {
+        margin-bottom: 8px;
+    }
+
+    /* フッター */
+    .restaurant-page .site-footer {
+        padding: 45px 15px 30px;
+    }
+
+    .restaurant-page .footer-logo img {
+        width: 100px;
+    }
+
+    .restaurant-page .footer-address {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .restaurant-page .footer-links a {
+        min-width: 180px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* 小さいスマートフォン */
+
+@media screen and (max-width: 480px) {
+
+    /* メインビジュアル */
+    .restaurant-hero {
+        padding: 50px 15px 70px;
+    }
+
+    .restaurant-main-title {
+        margin-bottom: 25px;
+    }
+
+    /* お料理 */
+    .restaurant-dishes {
+        padding: 65px 15px 0;
+    }
+
+    .restaurant-page .vertical-heading {
+        font-size: 22px;
+        margin-bottom: 28px;
+    }
+
+    .dishes-gallery {
+        gap: 15px;
+    }
+
+    /* 地酒 */
+    .restaurant-sake {
+        padding: 65px 15px 0;
+    }
+
+    /* 店舗情報 */
+    .restaurant-information {
+        padding: 70px 15px;
+    }
+
+    .information-item {
+        font-size: 13px;
+    }
+
+    .information-item dt {
+        width: 75px;
+    }
+
+    .information-map iframe {
+        aspect-ratio: 1 / 1;
+    }
+
+}

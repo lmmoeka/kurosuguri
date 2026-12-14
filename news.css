@@ -1,0 +1,414 @@
+
+@charset "utf-8";
+
+
+/* 基本設定 */
+
+.news-page {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #f1ece8;
+    color: #263900;
+    font-family: "Kaisei Decol", serif;
+}
+
+.news-page * {
+    box-sizing: border-box;
+}
+
+.news-page h1,
+.news-page h2 {
+    font-family: "Hina Mincho", serif;
+    font-weight: 400;
+}
+
+
+/* ページタイトル */
+
+.news-heading {
+    padding: 100px 0 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.news-heading h1 {
+    writing-mode: vertical-rl;
+    font-size: 35px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 2;
+}
+
+
+/* 記事一覧 */
+
+.news-list-section {
+    width: 100%;
+    padding: 0 30px;
+}
+
+.news-list {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* 記事 */
+
+.news-item {
+    display: flex;
+    align-items: stretch;
+    gap: 45px;
+
+    padding: 40px;
+    margin-bottom: 30px;
+
+    background-color: #e8e1d9;
+
+    transition: background-color 0.3s ease;
+}
+
+
+/* 写真 */
+
+.news-image {
+    flex: 0 0 38%;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+.news-item:hover .news-image img {
+    transform: scale(1.04);
+}
+
+
+/* 記事本文 */
+
+.news-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+
+/* 日付・カテゴリー */
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.news-meta time {
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #263900;
+}
+
+
+/* カテゴリー */
+
+.news-category {
+    display: inline-block;
+    padding: 5px 12px;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    border: 1px solid #263900;
+    color: #263900;
+}
+
+.category-event {
+    border-color: #a35146;
+    color: #a35146;
+}
+
+.category-product {
+    border-color: #263900;
+    color: #263900;
+}
+
+.category-report {
+    border-color: #263900;
+    color: #263900;
+}
+
+.category-farm {
+    border-color: #263900;
+    color: #263900;
+}
+
+
+/* 記事タイトル */
+
+.news-content h2 {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+
+/* 本文 */
+
+.news-content p {
+    font-size: 18px;
+    line-height: 2.2;
+    letter-spacing: 0.5px;
+    color: #514f43;
+}
+
+
+/* Read more */
+
+.news-read-more {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    max-width: 130px;
+
+    margin-top: 25px;
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid #a35146;
+
+    color: #263900;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.news-read-more span {
+    color: #a35146;
+    font-size: 16px;
+}
+
+
+/* ページ下部 */
+
+.news-bottom {
+    text-align: center;
+    padding: 100px 20px 20px;
+}
+
+.news-bottom-en {
+    color: #a35146;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.news-bottom > p:not(.news-bottom-en) {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 45px;
+}
+
+/* レスポンシブ対応 */
+
+/* タブレット */
+
+@media screen and (max-width: 1024px) {
+
+    /* ページタイトル */
+    .news-heading {
+        padding: 80px 0 110px;
+    }
+
+    /* 記事一覧 */
+    .news-list-section {
+        padding: 0 25px;
+    }
+
+    /* 記事 */
+    .news-item {
+        gap: 30px;
+        padding: 30px;
+    }
+
+    /* 写真 */
+    .news-image {
+        flex-basis: 35%;
+    }
+
+    /* 記事タイトル */
+    .news-content h2 {
+        font-size: 20px;
+    }
+
+    /* 本文 */
+    .news-content p {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+}
+
+
+/* スマートフォン */
+
+@media screen and (max-width: 767px) {
+
+    /* ページ全体 */
+    .news-page {
+        padding-top: 80px;
+        padding-bottom: 60px;
+    }
+
+    /* ページタイトル */
+    .news-heading {
+        padding: 60px 0 70px;
+    }
+
+    .news-heading h1 {
+        writing-mode: horizontal-tb;
+        font-size: 25px;
+        letter-spacing: 3px;
+        line-height: 1.6;
+    }
+
+    /* 記事一覧 */
+    .news-list-section {
+        padding: 0 20px;
+    }
+
+    /* 記事 */
+    .news-item {
+        flex-direction: column;
+        gap: 22px;
+        padding: 22px;
+        margin-bottom: 22px;
+    }
+
+    /* 写真 */
+    .news-image {
+        flex: none;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    /* 記事本文 */
+    .news-content {
+        width: 100%;
+    }
+
+    /* 日付・カテゴリー */
+    .news-meta {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .news-meta time {
+        font-size: 12px;
+    }
+
+    .news-category {
+        padding: 4px 10px;
+        font-size: 9px;
+    }
+
+    /* 記事タイトル */
+    .news-content h2 {
+        font-size: 18px;
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+
+    /* 本文 */
+    .news-content p {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    /* Read more */
+    .news-read-more {
+        margin-top: 20px;
+    }
+
+    /* ページ下部 */
+    .news-bottom {
+        padding: 70px 20px 10px;
+    }
+
+    .news-bottom-en {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .news-bottom > p:not(.news-bottom-en) {
+        font-size: 15px;
+        line-height: 2;
+        letter-spacing: 1px;
+        margin-bottom: 35px;
+    }
+
+}
+
+
+/* 小さいスマートフォン */
+
+@media screen and (max-width: 480px) {
+
+    /* 記事一覧 */
+    .news-list-section {
+        padding: 0 15px;
+    }
+
+    /* 記事 */
+    .news-item {
+        gap: 18px;
+        padding: 17px;
+        margin-bottom: 18px;
+    }
+
+    /* 写真 */
+    .news-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    /* 日付・カテゴリー */
+    .news-meta {
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    /* 記事タイトル */
+    .news-content h2 {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    /* 本文 */
+    .news-content p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    /* ページ下部 */
+    .news-bottom {
+        padding-top: 55px;
+    }
+
+    .news-bottom > p:not(.news-bottom-en) {
+        font-size: 14px;
+    }
+
+}

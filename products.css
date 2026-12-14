@@ -1,0 +1,465 @@
+
+@charset "utf-8";
+
+
+/* 基本設定 */
+
+.products-page {
+    background-color: #f1ece8;
+    color: #263900;
+    font-family: "Kaisei Decol", serif;
+}
+
+.products-page * {
+    box-sizing: border-box;
+}
+
+.products-main {
+    padding-top: 110px;
+}
+
+.products-page h1,
+.products-page h2,
+.products-page p {
+    font-weight: 400;
+}
+
+.products-page p {
+    font-size: 18px;
+    line-height: 2.2;
+    letter-spacing: 1px;
+}
+
+.products-page img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+/* 見出しフォント */
+.products-page h1,
+.products-page h2,
+.products-page h3 {
+    font-family: "Hina Mincho", serif;
+}
+
+
+
+/* ページタイトル */
+
+.products-heading {
+    padding: 100px 0 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-heading h1 {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    font-size: 35px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 2;
+}
+
+
+/* 農産物紹介 */
+
+.farm-product-section {
+    padding: 0 30px 90px;
+}
+
+.farm-product-inner {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.farm-product-inner h2 {
+    margin-bottom: 25px;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.8;
+}
+
+/* 写真と文章 */
+.farm-product-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* 写真 */
+.farm-product-image {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.farm-product-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* 説明文 */
+.farm-product-text {
+    flex: 1;
+    padding-top: 5px;
+}
+
+.farm-product-text p {
+    margin-bottom: 10px;
+}
+
+
+/* おすすめ商品 */
+
+.recommended-products {
+    padding: 100px 30px 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* 縦書きタイトル */
+.recommended-products .vertical-heading {
+    margin-bottom: 90px;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    line-height: 1.5;
+}
+
+/* 商品一覧 */
+.recommended-products-grid {
+    width: 100%;
+    max-width: 800px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 50px;
+    row-gap: 45px;
+}
+
+/* 商品カード */
+.recommended-item {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.recommended-item:hover {
+    opacity: 0.7;
+}
+
+/* 商品画像 */
+.recommended-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background-color: #e9e2d9;
+}
+
+.recommended-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 商品名 */
+.recommended-name {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+
+/* フッター */
+
+.products-page .site-footer {
+    padding: 55px 20px 35px;
+    background-color: #1e3000;
+    color: #f1ece8;
+    text-align: center;
+}
+
+.products-page .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.products-page .footer-logo img {
+    width: 150px;
+    margin-bottom: 25px;
+}
+
+.products-page .footer-address {
+    margin-bottom: 35px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.products-page .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.products-page .footer-links a {
+    min-width: 190px;
+    padding: 12px 20px;
+    border: 1px solid #d8d4c8;
+    border-radius: 30px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.products-page .footer-links a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.products-page .copyright {
+    margin-top: 100px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+/* カテゴリーリンクの移動位置 */
+
+.farm-product-section {
+    scroll-margin-top: 170px;
+}
+
+/* レスポンシブ対応 */
+
+/* タブレット */
+
+@media screen and (max-width: 1024px) {
+
+    /* ページタイトル */
+    .products-heading {
+        padding: 80px 0 110px;
+    }
+
+    /* 農産物紹介 */
+    .farm-product-section {
+        padding: 0 25px 75px;
+    }
+
+    .farm-product-content {
+        gap: 30px;
+    }
+
+    .farm-product-image {
+        width: 220px;
+    }
+
+    .products-page p {
+        font-size: 16px;
+        line-height: 2;
+    }
+
+    /* おすすめ商品 */
+    .recommended-products {
+        padding: 80px 30px 120px;
+    }
+
+    .recommended-products .vertical-heading {
+        margin-bottom: 70px;
+    }
+
+    .recommended-products-grid {
+        max-width: 700px;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 35px;
+        row-gap: 40px;
+    }
+
+}
+
+
+/* スマートフォン */
+
+@media screen and (max-width: 767px) {
+
+    /* メイン */
+    .products-main {
+        padding-top: 80px;
+    }
+
+
+    /* ページタイトル */
+    .products-heading {
+        padding: 60px 0 70px;
+    }
+
+    .products-heading h1 {
+        writing-mode: horizontal-tb;
+        text-orientation: mixed;
+        font-size: 25px;
+        letter-spacing: 3px;
+        line-height: 1.6;
+    }
+
+    /* 農産物紹介 */
+    .farm-product-section {
+        padding: 0 20px 65px;
+        scroll-margin-top: 100px;
+    }
+
+    .farm-product-inner h2 {
+        font-size: 19px;
+        margin-bottom: 18px;
+    }
+
+    .farm-product-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .farm-product-image {
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .farm-product-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .farm-product-text {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .products-page p {
+        font-size: 14px;
+        line-height: 2;
+        letter-spacing: 0.5px;
+    }
+
+    .farm-product-text p {
+        margin-bottom: 8px;
+    }
+
+    /* おすすめ商品 */
+    .recommended-products {
+        padding: 65px 20px 90px;
+    }
+
+    .recommended-products .vertical-heading {
+        writing-mode: horizontal-tb;
+        text-orientation: mixed;
+        font-size: 24px;
+        letter-spacing: 3px;
+        margin-bottom: 40px;
+    }
+
+    .recommended-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 18px;
+        row-gap: 30px;
+    }
+
+    .recommended-name {
+        margin-top: 9px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* フッター */
+    .products-page .site-footer {
+        padding: 45px 15px 30px;
+    }
+
+    .products-page .footer-logo img {
+        width: 125px;
+    }
+
+    .products-page .footer-address {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 25px;
+    }
+
+    .products-page .footer-links a {
+        min-width: 180px;
+        font-size: 13px;
+    }
+
+    .products-page .copyright {
+        margin-top: 65px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* 小さいスマートフォン */
+
+@media screen and (max-width: 480px) {
+
+    /* ページタイトル */
+    .products-heading {
+        padding: 55px 0 60px;
+    }
+
+    .products-heading h1 {
+        font-size: 23px;
+    }
+
+    /* 農産物紹介 */
+    .farm-product-section {
+        padding: 0 15px 55px;
+    }
+
+    .farm-product-inner h2 {
+        font-size: 17px;
+    }
+
+    .products-page p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    /* おすすめ商品 */
+    .recommended-products {
+        padding: 55px 15px 75px;
+    }
+
+    .recommended-products .vertical-heading {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    .recommended-products-grid {
+        column-gap: 12px;
+        row-gap: 25px;
+    }
+
+    .recommended-name {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* カテゴリーリンクの移動位置 */
+
+@media screen and (max-width: 767px) {
+
+    .farm-product-section {
+        scroll-margin-top: 110px;
+    }
+
+}

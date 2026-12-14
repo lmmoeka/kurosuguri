@@ -1,0 +1,830 @@
+
+@charset "utf-8";
+
+
+/* 基本設定 */
+
+.about-page {
+    background-color: #f1ece8;
+    color: #263900;
+    font-family: "Kaisei Decol", serif;
+}
+
+.about-page .about-main {
+    padding-top: 100px;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page p {
+    font-weight: 400;
+}
+
+.about-page h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+.about-page p {
+    font-size: 18px;
+    line-height: 2.4;
+    letter-spacing: 1px;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+    font-family: "Hina Mincho", serif;
+}
+
+
+
+/* ページタイトル */
+
+.about-heading {
+    padding: 100px 0 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-heading h1 {
+    writing-mode: vertical-rl;
+    font-size: 30px;
+    letter-spacing: 5px;
+    line-height: 2;
+}
+
+
+/* 筑北村について */
+
+.about-location {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.location-text {
+    width: 600px;
+}
+
+.location-text h2 {
+    margin-bottom: 50px;
+}
+
+.location-description p {
+    margin-bottom: 20px;
+}
+
+.location-map {
+    width: 400px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.location-map img {
+    width: 70%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* 農園のものづくり */
+
+.about-production {
+    max-width: 1100px;
+    min-height: 330px;
+    margin: 0 auto;
+    padding: 0 40px 150px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.production-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 65px;
+}
+
+.production-images {
+    width: 300px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.production-image-main {
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.production-image-sub {
+    width: 165px;
+    height: 180px;
+    object-fit: cover;
+    align-self: flex-end;
+}
+
+.production-text {
+    flex-shrink: 0;
+}
+
+.production-text h2 {
+    margin-bottom: 50px;
+}
+
+.production-description p {
+    width: 600px;
+    margin-bottom: 12px;
+}
+
+.production-button {
+    align-self: flex-end;
+    flex-shrink: 0;
+}
+
+
+/* レストラン */
+
+.about-restaurant {
+    max-width: 1100px;
+    min-height: 330px;
+    margin: 0 auto;
+    padding: 0 40px 150px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.about-restaurant-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-restaurant-text {
+    flex-shrink: 0;
+}
+
+.about-restaurant-text h2 {
+    margin-bottom: 50px;
+}
+
+.restaurant-description p {
+    width: 500px;
+    margin-bottom: 12px;
+}
+
+.about-restaurant-images {
+    width: 400px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.restaurant-food-image {
+    width: 250px;
+    height: 140px;
+    object-fit: cover;
+}
+
+.restaurant-food-image2 {
+    width: 220px;
+    height: 130px;
+    align-self: center;
+    object-fit: cover;
+}
+
+.restaurant-sake-image {
+    width: 380px;
+    height: 170px;
+    object-fit: cover;
+}
+
+.restaurant-button {
+    align-self: flex-end;
+    flex-shrink: 0;
+}
+
+
+/* 農園の想い */
+
+.about-message {
+    padding: 0 40px 150px;
+}
+
+.message-image-wrap {
+    position: relative;
+    display: grid;
+
+    max-width: 1100px;
+    min-height: 650px;
+    margin: 0 auto;
+
+    overflow: hidden;
+}
+
+.message-image {
+    grid-area: 1 / 1;
+
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.99;
+}
+
+.message-overlay {
+    grid-area: 1 / 1;
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    min-height: 650px;
+    padding: 60px 8%;
+
+    display: flex;
+    align-items: center;
+
+    background: rgba(241, 236, 232, 0.84);
+    color: #263900;
+}
+
+.message-content {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.message-overlay h2 {
+    margin-bottom: 25px;
+
+    font-size: 22px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+
+    color: #263900;
+}
+
+.message-lead {
+    margin-bottom: 18px;
+
+    font-size: 18px !important;
+    letter-spacing: 1.5px !important;
+    color: #263900;
+}
+
+.message-intro {
+    margin-bottom: 15px;
+    color: #263900;
+}
+
+.message-activities {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    margin-top: 50px;
+}
+
+.message-activity {
+    padding-left: 20px;
+    border-left: 2px solid #a6ae96;
+}
+
+.message-activity h3 {
+    margin-bottom: 6px;
+
+    font-size: 17px;
+    letter-spacing: 1.5px;
+
+    color: #263900;
+}
+
+.message-activity p {
+    font-size: 14px;
+    line-height: 2.1;
+    color: #45513b;
+}
+
+.message-button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 35px;
+}
+
+
+/* ボタン */
+
+.about-page .btn-capsule {
+    background-color: transparent;
+    color: #263900;
+
+    border: 1px solid #c9c5b7;
+    border-radius: 30px;
+
+    font-size: 16px;
+    letter-spacing: 2px;
+
+    transition: background-color 0.3s ease;
+}
+
+.about-page .btn-capsule:hover {
+    background-color: var(--light);
+}
+
+
+/* フッター */
+
+/* style.cssの共通フッターを使用 */
+
+/* ==============================
+   レスポンシブ対応
+============================== */
+
+
+/* タブレット（1024px以下） */
+
+@media screen and (max-width: 1024px) {
+
+    /* ページタイトル */
+
+    .about-heading {
+        padding: 80px 0 120px;
+    }
+
+
+    /* 筑北村について */
+
+    .about-location {
+        padding: 0 30px 120px;
+        gap: 30px;
+    }
+
+    .location-text {
+        width: 55%;
+    }
+
+    .location-map {
+        width: 35%;
+    }
+
+    .about-page p {
+        font-size: 16px;
+    }
+
+
+    /* 農園のものづくり */
+
+    .about-production {
+        padding: 0 30px 120px;
+    }
+
+    .production-inner {
+        gap: 30px;
+    }
+
+    .production-images {
+        width: 230px;
+    }
+
+    .production-image-main {
+        width: 190px;
+        height: 160px;
+    }
+
+    .production-image-sub {
+        width: 145px;
+        height: 155px;
+    }
+
+    .production-description p {
+        width: auto;
+    }
+
+
+    /* レストラン */
+
+    .about-restaurant {
+        padding: 0 30px 120px;
+    }
+
+    .about-restaurant-inner {
+        gap: 30px;
+    }
+
+    .restaurant-description p {
+        width: auto;
+    }
+
+    .about-restaurant-images {
+        width: 300px;
+    }
+
+    .restaurant-food-image {
+        width: 210px;
+    }
+
+    .restaurant-food-image2 {
+        width: 180px;
+    }
+
+    .restaurant-sake-image {
+        width: 290px;
+    }
+
+
+    /* 農園の想い */
+
+    .about-message {
+        padding: 0 30px 120px;
+    }
+
+    .message-image-wrap {
+        min-height: 600px;
+    }
+
+    .message-image,
+    .message-overlay {
+        min-height: 600px;
+    }
+
+    .message-overlay {
+        padding: 50px 6%;
+    }
+
+}
+
+
+/* スマートフォン（767px以下） */
+
+@media screen and (max-width: 767px) {
+
+    /* 共通 */
+
+    .about-page .about-main {
+        padding-top: 75px;
+    }
+
+    .about-page h2 {
+        font-size: 21px;
+        line-height: 1.8;
+    }
+
+    .about-page p {
+        font-size: 14px;
+        line-height: 2.2;
+        letter-spacing: 0.5px;
+    }
+
+    .about-page p br {
+        display: none;
+    }
+
+
+    /* ページタイトル */
+
+    .about-heading {
+        padding: 80px 20px 90px;
+    }
+
+    .about-heading h1 {
+        writing-mode: horizontal-tb;
+        font-size: 25px;
+        letter-spacing: 3px;
+        line-height: 1.8;
+        text-align: center;
+    }
+
+
+    /* 筑北村について */
+
+    .about-location {
+        padding: 0 25px 100px;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .location-text {
+        width: 100%;
+    }
+
+    .location-text h2 {
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .location-description p {
+        margin-bottom: 20px;
+    }
+
+    .location-map {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .location-map img {
+        width: 85%;
+    }
+
+
+    /* 農園のものづくり */
+
+    .about-production {
+        min-height: auto;
+        padding: 0 25px 100px;
+    }
+
+    .production-inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .production-images {
+        width: 100%;
+        max-width: 350px;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .production-image-main {
+        width: 58%;
+        height: auto;
+        aspect-ratio: 5 / 4;
+    }
+
+    .production-image-sub {
+        width: 38%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        align-self: auto;
+    }
+
+    .production-text {
+        width: 100%;
+    }
+
+    .production-text h2 {
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .production-description p {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .production-button {
+        align-self: center;
+        margin-top: 10px;
+    }
+
+
+    /* レストラン */
+
+    .about-restaurant {
+        min-height: auto;
+        padding: 0 25px 100px;
+    }
+
+    .about-restaurant-inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .about-restaurant-text {
+        width: 100%;
+    }
+
+    .about-restaurant-text h2 {
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .restaurant-description p {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .about-restaurant-images {
+        width: 100%;
+        max-width: 350px;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .restaurant-food-image {
+        width: 75%;
+        height: auto;
+        aspect-ratio: 5 / 3;
+    }
+
+    .restaurant-food-image2 {
+        width: 65%;
+        height: auto;
+        aspect-ratio: 5 / 3;
+    }
+
+    .restaurant-sake-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .restaurant-button {
+        align-self: center;
+        margin-top: 10px;
+    }
+
+
+    /* 農園の想い */
+
+    .about-message {
+        padding: 0 15px 90px;
+    }
+
+    .message-image-wrap {
+        display: block;
+        min-height: auto;
+    }
+
+    .message-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+    }
+
+    .message-overlay {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 45px 22px;
+    }
+
+    .message-content {
+        width: 100%;
+    }
+
+    .message-overlay h2 {
+        font-size: 21px;
+        letter-spacing: 1px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .message-lead {
+        font-size: 15px !important;
+        letter-spacing: 0.5px !important;
+    }
+
+    .message-intro {
+        margin-bottom: 15px;
+    }
+
+    .message-activities {
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .message-activity {
+        padding-left: 15px;
+    }
+
+    .message-activity h3 {
+        font-size: 15px;
+        letter-spacing: 0.5px;
+    }
+
+    .message-activity p {
+        font-size: 13px;
+        line-height: 2;
+    }
+
+    .message-button {
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+
+    /* ボタン */
+
+    .about-page .btn-capsule {
+        writing-mode: horizontal-tb;
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* 小型スマートフォン（480px以下） */
+
+@media screen and (max-width: 480px) {
+
+
+
+    /* ページタイトル */
+
+    .about-heading {
+        padding: 65px 15px 75px;
+    }
+
+    .about-heading h1 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+
+    /* 各セクション */
+
+    .about-location,
+    .about-production,
+    .about-restaurant {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .about-location {
+        padding-bottom: 80px;
+    }
+
+    .about-production {
+        padding-bottom: 80px;
+    }
+
+    .about-restaurant {
+        padding-bottom: 80px;
+    }
+
+    .location-text h2,
+    .production-text h2,
+    .about-restaurant-text h2 {
+        font-size: 19px;
+    }
+
+
+    /* 農園の想い */
+
+    .about-message {
+        padding: 0 10px 75px;
+    }
+
+    .message-overlay {
+        padding: 35px 18px;
+    }
+
+    .message-overlay h2 {
+        font-size: 19px;
+    }
+
+    .message-lead {
+        font-size: 14px !important;
+    }
+
+    .message-activity h3 {
+        font-size: 14px;
+    }
+
+    .message-activity p {
+        font-size: 12px;
+    }
+
+}

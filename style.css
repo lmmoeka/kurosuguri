@@ -1,0 +1,1133 @@
+
+@charset "utf-8";
+
+/* 共通設定 */
+
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:root {
+    --bg: #f1ece8;
+    --green: #263900;
+    --light: #e8e1d9;
+}
+
+body {
+    font-family: "Kaisei Decol", serif;
+    color: var(--green);
+    line-height: 2;
+    background-color: var(--bg);
+}
+
+img {
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Hina Mincho", serif;
+}
+
+/* header */
+
+header {
+    width: 100%;
+    height: 150px;
+    padding: 30px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(241, 236, 232, 0.98) 0%,
+        rgba(241, 236, 232, 0.75) 55%,
+        rgba(241, 236, 232, 0) 100%
+    );
+
+    transition:
+        background-color 0.4s ease,
+        backdrop-filter 0.4s ease;
+}
+
+/* スクロール後 */
+
+header.is-scrolled {
+    background: rgba(241, 236, 232, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 2px 15px rgba(38, 57, 0, 0.05);
+}
+
+.logo img {
+    width: 150px;
+}
+
+.g-nav ul {
+    display: flex;
+    gap: 10px;
+}
+
+.g-nav li {
+    writing-mode: vertical-rl;
+    font-size: 16px;
+}
+
+.g-nav li img {
+    width: 50px;
+}
+
+
+.sp-only {
+    display: none;
+}
+
+
+/* ヒーローセクション */
+
+.hero-section {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+
+    animation: heroFadeIn 1.6s ease both;
+}
+
+.hero-copy {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 5px;
+    color: var(--green);
+
+    animation: heroCopyFadeIn 1.4s ease 0.3s both;
+}
+
+/* HERO画像アニメーション */
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* HEROコピーアニメーション */
+@keyframes heroCopyFadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -46%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+
+/* アバウトセクション */
+
+.about-section {
+    padding: 300px 40px 0px;
+    margin: 0 auto;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 65px;
+}
+
+/* セクションタイトル */
+
+.section-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    writing-mode: vertical-rl;
+}
+
+.vertical-title .en {
+    font-size: 12px;
+    letter-spacing: 2.5px;
+}
+
+.vertical-title .ja {
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+/* 縦書き本文 */
+
+.vertical-text-body {
+    height: 400px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 18px;
+    line-height: 2.4;
+    letter-spacing: 2px;
+}
+
+.vertical-text-body p {
+    margin-left: 22px;
+}
+
+.about-btn-wrap {
+    align-self: flex-end;
+}
+/* ボタン */
+
+.btn-capsule {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #d6d1c0;
+    background-color: transparent;
+    border-radius: 30px;
+
+    padding: 18px 10px;
+    writing-mode: vertical-rl;
+    font-size: 18px;
+    letter-spacing: 2px;
+
+    transition: background-color 0.3s ease;
+}
+
+/* ホバー時 */
+
+.btn-capsule:hover {
+    background-color: var(--light);
+}
+
+/* 材料セクション */
+
+.ingredients-section {
+    padding: 300px 40px 0px;
+    text-align: center;
+}
+
+/* セクションタイトル縦書き */
+
+.section-title-center {
+    writing-mode: vertical-rl;
+    margin: 0 auto 50px;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+
+/* 食材一覧 */
+
+.ingredients-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 65px;
+}
+
+.ingredient-item {
+    width: 220px;
+    text-align: center;
+}
+
+
+/* 丸い食材画像 */
+
+.circle-thumb {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 220px;
+    text-align: center;
+
+    transition: transform 0.4s ease;
+}
+
+.circle-thumb img {
+    display: block;
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+/* 食材名 */
+
+.ingredient-name {
+    width: 100%;
+    writing-mode: vertical-rl;
+    align-content: center;
+    margin: 40px auto 0;
+
+    font-size: 25px;
+    letter-spacing: 3px;
+
+    transition: color 0.4s ease;
+}
+
+/* ホバー時 */
+
+.circle-thumb:hover {
+    transform: translateY(-8px);
+}
+
+.circle-thumb:hover img {
+    transform: scale(1.06);
+    filter: brightness(0.88);
+}
+
+.circle-thumb:hover .ingredient-name {
+    color: #a35146;
+}
+
+/* キーボード操作時 */
+
+.circle-thumb:focus-visible {
+    outline: 2px solid #a35146;
+    outline-offset: 6px;
+    border-radius: 4px;
+}
+
+/* おすすめ商品セクション */
+
+.products-section {
+    padding: 300px 40px 0px;
+}
+
+.products-section .section-title-center {
+    margin-bottom: 65px;
+}
+
+.products-grid {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.products-grid .slick-slide {
+    padding: 30px;
+}
+
+.product-item {
+    width: 150px;
+    padding: 30px;
+    text-align: left;
+    transform: scale(0.82);
+    transition: transform 0.5s ease;
+}
+
+.products-grid .slick-center .product-item {
+    transform: scale(1);
+}
+
+.product-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.product-name {
+    font-size: 20px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+.product-price {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.products-grid .slick-list {
+    padding: 20px 0 35px !important;
+}
+
+.products-grid .slick-dots {
+    bottom: -35px;
+}
+
+.products-grid .slick-dots li button:before {
+    color: var(--green);
+    font-size: 10px;
+}
+
+
+/* レストランセクション */
+
+.restaurant-section {
+    padding: 300px 40px 0px;
+}
+
+.restaurant-about-section {
+    padding: 100px 40px;
+    margin: 0 auto;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 65px;
+}
+
+.restaurant-card {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #EEE8E2;
+    border-radius: 0 50px 0 50px;
+    padding: 75px 100px;
+}
+
+.card-title {
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.restaurant-img-wrap {
+    max-width: 750px;
+    margin: 0 auto 70px;
+}
+
+.restaurant-img-wrap img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.restaurant-btn-wrap {
+    margin-top: 30px;
+}
+
+
+/* ニュースセクション */
+
+.news-section {
+    padding: 300px 40px;
+    text-align: center;
+}
+
+.news-section .section-title-center {
+    margin-bottom: 45px;
+}
+
+.news-list {
+    font-size: 20px;
+    line-height: 2.5;
+    margin-bottom: 35px;
+    color: var(--green);
+}
+
+.news-date {
+    margin-right: 25px;
+}
+
+.news-list a {
+    display: inline-block;
+    margin-top: 15px;
+    border-bottom: 1px solid #263900;
+    padding-bottom: 5px;
+}
+
+/* footer */
+
+.site-footer {
+    background-color: var(--green);
+    color: var(--bg);
+    padding: 65px 30px 35px;
+    text-align: center;
+}
+
+.footer-logo img {
+    width: 150px;
+    margin-bottom: 30px;
+}
+
+.footer-address {
+    font-size: 16px;
+    line-height: 2.5;
+    margin-bottom: 30px;
+}
+
+.footer-logo-links img {
+    width: 45px;
+    margin: 10px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0 65px;
+}
+
+.footer-links a {
+    border: 1px solid rgba(241, 236, 232, 0.5);
+    border-radius: 25px;
+    padding: 8px 30px;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+/* コピーライト */
+.site-footer .copyright {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    margin-top: 100px;
+}
+
+
+/* JavaScript：スクロールフェードイン */
+
+/* 表示前 */
+
+.fadeIn {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+/* 表示後 */
+
+.fadeIn.up {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   レスポンシブ対応
+============================== */
+
+
+/* タブレット（1024px以下） */
+
+@media screen and (max-width: 1024px) {
+
+    /* ヘッダー */
+
+    header {
+        padding: 25px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .g-nav ul {
+        gap: 8px;
+    }
+
+    .g-nav li {
+        font-size: 14px;
+    }
+
+    .g-nav li img {
+        width: 42px;
+    }
+
+
+    /* アバウト */
+
+    .about-section {
+        padding: 200px 30px 0;
+        gap: 40px;
+    }
+
+    .vertical-text-body {
+        font-size: 16px;
+        height: 380px;
+    }
+
+    .vertical-title .ja {
+        font-size: 26px;
+    }
+
+
+    /* 食材 */
+
+    .ingredients-section {
+        padding: 200px 30px 0;
+    }
+
+    .ingredients-grid {
+        gap: 35px;
+    }
+
+    .ingredient-item,
+    .circle-thumb {
+        width: 190px;
+    }
+
+    .circle-thumb img {
+        width: 190px;
+        height: 190px;
+    }
+
+
+    /* おすすめ商品 */
+
+    .products-section {
+        padding: 200px 30px 0;
+    }
+
+    .products-grid {
+        width: 95%;
+    }
+
+    .products-grid .slick-slide {
+        padding: 15px;
+    }
+
+    .product-item {
+        padding: 15px;
+    }
+
+
+    /* レストラン */
+
+    .restaurant-section {
+        padding: 200px 30px 0;
+    }
+
+    .restaurant-card {
+        padding: 60px 50px;
+    }
+
+    .restaurant-about-section {
+        gap: 40px;
+    }
+
+
+    /* ニュース */
+
+    .news-section {
+        padding: 200px 30px;
+    }
+
+    .news-list {
+        font-size: 17px;
+    }
+
+}
+
+
+/* スマートフォン（767px以下） */
+
+@media screen and (max-width: 767px) {
+
+    /* 共通 */
+
+    body {
+        line-height: 1.9;
+    }
+
+
+    /* ヘッダー */
+
+    header {
+        height: auto;
+        min-height: 90px;
+        padding: 15px 18px;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    .g-nav {
+        flex: 0 1 auto;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    .g-nav ul {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-end;
+        gap: 12px;
+        width: auto;
+        margin: 0;
+    }
+
+    .g-nav li {
+        writing-mode: vertical-rl;
+        white-space: nowrap;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .g-nav li img {
+        width: 28px;
+    }
+
+
+    /* ヒーロー */
+
+    .hero-section {
+        height: 85vh;
+        min-height: 550px;
+        max-height: 750px;
+    }
+
+    .hero-img {
+        object-position: center center;
+    }
+
+    .sp-only {
+        display: block;
+    }
+
+    .hero-copy {
+        width: 90%;
+        font-size: clamp(21px, 5vw, 30px);
+        letter-spacing: 2px;
+        line-height: 2.2;
+    }
+
+
+    /* アバウト */
+
+    .about-section {
+        padding: 120px 25px 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .section-title {
+        writing-mode: horizontal-tb;
+        align-items: center;
+        text-align: center;
+        gap: 5px;
+    }
+
+    .vertical-title .en {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .vertical-title .ja {
+        font-size: clamp(21px, 5vw, 27px);
+        letter-spacing: 2px;
+        line-height: 1.8;
+    }
+
+    .vertical-title .ja br {
+        display: none;
+    }
+
+    .vertical-text-body {
+        width: 100%;
+        height: auto;
+        writing-mode: horizontal-tb;
+        font-size: 14px;
+        line-height: 2.3;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+    .vertical-text-body p {
+        margin: 0 0 25px;
+    }
+
+    .about-btn-wrap {
+        align-self: center;
+        margin-top: 10px;
+    }
+
+    .btn-capsule {
+        writing-mode: horizontal-tb;
+        padding: 12px 28px;
+        font-size: 14px;
+        border-radius: 30px;
+    }
+
+
+    /* 食材 */
+
+    .ingredients-section {
+        padding: 130px 20px 0;
+    }
+
+    .section-title-center {
+        font-size: 29px;
+        letter-spacing: 3px;
+        margin-bottom: 35px;
+    }
+
+    .ingredients-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        gap: 35px 15px;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .ingredient-item {
+        width: 100%;
+    }
+
+    .circle-thumb {
+        width: 100%;
+    }
+
+    .circle-thumb img {
+        width: min(100%, 160px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .ingredient-name {
+        writing-mode: horizontal-tb;
+        font-size: 19px;
+        letter-spacing: 2px;
+        margin-top: 15px;
+    }
+
+    .circle-thumb:hover {
+        transform: none;
+    }
+
+    .circle-thumb:hover img {
+        transform: none;
+        filter: none;
+    }
+
+
+    /* おすすめ商品 */
+
+    .products-section {
+        padding: 130px 15px 0;
+    }
+
+    .products-section .section-title-center {
+        margin-bottom: 35px;
+    }
+
+    .products-grid {
+        width: 100%;
+    }
+
+    .products-grid .slick-slide {
+        padding: 8px;
+    }
+
+    .product-item {
+        width: 100%;
+        padding: 8px;
+        transform: scale(1);
+    }
+
+    .products-grid .slick-center .product-item {
+        transform: scale(1);
+    }
+
+    .product-name {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .product-price {
+        font-size: 13px;
+    }
+
+    .products-grid .slick-list {
+        padding: 10px 0 30px !important;
+    }
+
+    .products-grid .slick-dots {
+        bottom: -25px;
+    }
+
+
+    /* レストラン */
+
+    .restaurant-section {
+        padding: 130px 15px 0;
+    }
+
+    .restaurant-card {
+        padding: 40px 20px;
+        border-radius: 0 30px 0 30px;
+    }
+
+    .card-title {
+        font-size: 29px;
+        margin-bottom: 25px;
+    }
+
+    .restaurant-img-wrap {
+        width: 100%;
+        margin-bottom: 35px;
+    }
+
+    .restaurant-img-wrap img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .restaurant-about-section {
+        padding: 20px 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .restaurant-about-section .vertical-title {
+        align-items: center;
+    }
+
+    .restaurant-about-section .vertical-text-body {
+        font-size: 14px;
+    }
+
+    .restaurant-btn-wrap {
+        margin-top: 15px;
+    }
+
+
+    /* ニュース */
+
+    .news-section {
+        padding: 130px 20px;
+    }
+
+    .news-section .section-title-center {
+        margin-bottom: 30px;
+    }
+
+    .news-list {
+        font-size: 13px;
+        line-height: 2;
+        text-align: left;
+    }
+
+    .news-list li {
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(38, 57, 0, 0.2);
+    }
+
+    .news-list a {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 0;
+        border: none;
+        padding-bottom: 0;
+    }
+
+    .news-date {
+        font-size: 12px;
+        margin-right: 0;
+        opacity: 0.7;
+    }
+
+    .news-text {
+        line-height: 1.8;
+    }
+
+
+    /* フッター */
+
+    .site-footer {
+        padding: 50px 20px 25px;
+    }
+
+    .footer-logo img {
+        width: 120px;
+        margin-bottom: 20px;
+    }
+
+    .footer-address {
+        font-size: 13px;
+        line-height: 2.2;
+        margin-bottom: 25px;
+    }
+
+    .footer-logo-links img {
+        width: 38px;
+        margin: 8px;
+    }
+
+    .footer-links {
+        gap: 12px;
+        margin: 25px 0 45px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+        padding: 8px 25px;
+    }
+
+    .site-footer .copyright {
+        font-size: 10px;
+        margin-top: 60px;
+        letter-spacing: 0.5px;
+    }
+
+}
+
+
+/* 小型スマートフォン（480px以下） */
+
+@media screen and (max-width: 480px) {
+
+    /* ヘッダー */
+
+    header {
+        padding: 12px;
+        gap: 10px;
+        min-height: 75px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .g-nav ul {
+        gap: 8px;
+    }
+
+    .g-nav li {
+        font-size: 10px;
+    }
+
+    .g-nav li img {
+        width: 23px;
+    }
+
+
+    /* ヒーロー */
+
+    .hero-section {
+        height: 75vh;
+        min-height: 480px;
+    }
+
+    .hero-copy {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+
+    /* アバウト */
+
+    .about-section {
+        padding: 100px 18px 0;
+    }
+
+    .vertical-title .ja {
+        font-size: 22px;
+    }
+
+
+    /* 食材 */
+
+    .ingredients-section {
+        padding: 110px 15px 0;
+    }
+
+    .section-title-center {
+        font-size: 26px;
+    }
+
+    .circle-thumb img {
+        max-width: 140px;
+    }
+
+    .ingredient-name {
+        font-size: 17px;
+    }
+
+
+    /* おすすめ商品 */
+
+    .products-section {
+        padding: 110px 10px 0;
+    }
+
+    .product-name {
+        font-size: 13px;
+    }
+
+    .product-price {
+        font-size: 12px;
+    }
+
+
+    /* レストラン */
+
+    .restaurant-section {
+        padding: 110px 12px 0;
+    }
+
+    .restaurant-card {
+        padding: 35px 15px;
+    }
+
+    .restaurant-about-section {
+        padding: 15px 0;
+    }
+
+
+    /* ニュース */
+
+    .news-section {
+        padding: 110px 18px;
+    }
+
+}

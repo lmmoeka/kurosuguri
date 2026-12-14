@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>お問い合わせ｜くろすぐり農園</title>
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- お問い合わせ専用CSS -->
+    <link rel="stylesheet" href="contact.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;500;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body class="contact-page">
+
+    <!-- ヘッダーエリア -->
+    <header class="site-header">
+        <a class="logo" href="./index.html">
+            <img src="./img/logo-nouen-green.png" alt="くろすぐり農園">
+        </a>
+
+        <nav class="g-nav">
+            <ul>
+                <li><a href="./about.html">農園について</a></li>
+                <li><a href="./products.html">つくっているもの</a></li>
+                <li><a href="./restaurant.html">KUROSUGURI</a></li>
+                <li><a href="./news.html">お知らせ</a></li>
+                <li><a href="./contact.html">お問い合わせ</a></li>
+                <li><a href="./store.html"><img src="./img/cartlogo.png" alt="オンラインショップ"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- メイン -->
+    <main class="contact-main">
+
+        <!-- お問い合わせタイトル -->
+          <!-- ページタイトル -->
+        <section class="contact-heading fadeIn">
+            <h1>お問い合わせ</h1>
+        </section>
+
+        <section class="contact-section">
+
+            <!-- お問い合わせフォーム -->
+            <div class="contact-form-wrap fadeIn">
+
+                <form class="contact-form" action="#" method="post">
+
+                    <!-- お問い合わせ内容 -->
+                    <div class="form-group">
+                        <label for="inquiry">
+                            お問い合わせ内容
+                            <span class="required">*</span>
+                        </label>
+
+                        <select id="inquiry" name="inquiry" required>
+                            <option value="" selected disabled>選択してください</option>
+                            <option value="商品について">商品について</option>
+                            <option value="ご注文について">ご注文について</option>
+                            <option value="レストランについて">レストランについて</option>
+                            <option value="農園について">農園について</option>
+                            <option value="その他">その他</option>
+                        </select>
+                    </div>
+
+
+                    <!-- 個人・法人 -->
+                    <fieldset class="form-group form-type">
+                        <legend>
+                            個人・法人
+                            <span class="required">*</span>
+                        </legend>
+
+                        <div class="radio-group">
+                            <label class="radio-item">
+                                <input
+                                    type="radio"
+                                    name="customer-type"
+                                    value="個人"
+                                    required
+                                >
+                                <span>個人</span>
+                            </label>
+
+                            <label class="radio-item">
+                                <input
+                                    type="radio"
+                                    name="customer-type"
+                                    value="法人"
+                                >
+                                <span>法人</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+
+                    <!-- お名前 -->
+                    <div class="form-group">
+                        <label for="name">
+                            お名前
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- ふりがな -->
+                    <div class="form-group">
+                        <label for="kana">
+                            ふりがな
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="kana"
+                            name="kana"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- 住所 -->
+                    <div class="form-group">
+                        <label for="address">住所</label>
+
+                        <input
+                            type="text"
+                            id="address"
+                            name="address"
+                            autocomplete="street-address"
+                        >
+                    </div>
+
+
+                    <!-- メールアドレス -->
+                    <div class="form-group">
+                        <label for="email">
+                            メールアドレス
+                            <span class="required">*</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- 備考 -->
+                    <div class="form-group">
+                        <label for="message">備考</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="8"
+                        ></textarea>
+                    </div>
+
+
+                    <!-- 送信ボタン -->
+                    <div class="form-submit">
+                        <button type="submit">
+                            送信する
+                            <span>→</span>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+
+    <!-- フッターエリア -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+
+            <div class="footer-logo fadeIn">
+                <img
+                    src="./img/logo-nouen-bgc.png"
+                    alt="くろすぐり農園 ロゴ"
+                    width="100"
+                >
+            </div>
+
+            <p class="footer-address fadeIn">
+                〒399-7501 長野県筑北村くろすぐり農園1-2-3<br>
+                TEL: 67-8901-2345
+            </p>
+
+            <div class="footer-logo-links fadeIn">
+                <a href="./store.html">
+                    <img src="./img/cartlogo2.png" alt="オンラインショップ">
+                </a>
+                <a href="./store.html">
+                    <img src="./img/Instagram_Glyph_White.png" alt="Instagram">
+                </a>
+                <a href="./store.html">
+                    <img src="./img/Facebook_Logo_Secondary.png" alt="Facebook">
+                </a>
+            </div>
+
+            <div class="footer-links fadeIn">
+                <a href="./contact.html">お問い合わせ</a>
+                <a href="#">特定商取引法に基づく表記</a>
+            </div>
+
+            <p class="copyright">
+                &copy; KUROSUGURI FARM All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Slick -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- 自分のJavaScript -->
+    <script src="./script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONLINE STORE｜くろすぐり農園</title>
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- オンラインストア専用CSS -->
+    <link rel="stylesheet" href="./store.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Hina Mincho -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hina+Mincho&display=swap" rel="stylesheet">
+
+
+<body class="shop-page" id="top">
+
+    <!-- ヘッダー -->
+    <header class="site-header">
+
+        <a class="logo" href="./index.html">
+            <img src="./img/logo-nouen-green.png" alt="くろすぐり農園">
+        </a>
+
+        <nav class="g-nav">
+            <ul>
+                <li><a href="./about.html">農園について</a></li>
+                <li><a href="./products.html">つくっているもの</a></li>
+                <li><a href="./restaurant.html">KUROSUGURI</a></li>
+                <li><a href="./news.html">お知らせ</a></li>
+                <li><a href="./contact.html">お問い合わせ</a></li>
+                <li><a href="./store.html"><img src="./img/cartlogo.png" alt="オンラインショップ"></a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- メイン -->
+    <main>
+
+        <!-- メインビジュアル -->
+        <section class="shop-hero">
+
+            <div class="shop-hero-inner">
+
+                <p class="shop-hero-en fadeIn">
+                    KUROSUGURI FARM
+                </p>
+
+                <h1 class="fadeIn">
+                    ONLINE STORE
+                </h1>
+
+                <p class="shop-hero-copy fadeIn">
+                    農園の恵みを、日々の食卓へ。
+                </p>
+
+                <p class="shop-hero-description fadeIn">
+                    自然豊かな筑北村から、こだわりの食材をお届けします。<br>
+                    一つひとつ丁寧につくった、くろすぐり農園の味わいをお楽しみください。
+                </p>
+
+                <a href="#shop-products" class="shop-scroll fadeIn">
+                    VIEW PRODUCTS
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- カテゴリー -->
+        <section class="shop-category">
+
+            <p class="shop-section-en fadeIn">
+                CATEGORY
+            </p>
+
+            <h2 class="shop-section-title fadeIn">
+                商品を探す
+            </h2>
+
+            <div class="category-list fadeIn">
+                <button type="button" class="category-item is-active" data-category="all" aria-pressed="true">
+                    ALL
+                </button>
+
+                <button type="button" class="category-item" data-category="ごま" aria-pressed="false">
+                    ごま
+                </button>
+
+                <button type="button" class="category-item" data-category="きのこ" aria-pressed="false">
+                    きのこ
+                </button>
+
+                <button type="button" class="category-item" data-category="お米" aria-pressed="false">
+                    お米
+                </button>
+
+                <button type="button" class="category-item" data-category="その他" aria-pressed="false">
+                    その他
+                </button>
+            </div>
+
+        </section>
+
+<!-- 商品一覧 -->
+<section class="shop-products" id="shop-products">
+
+    <div class="shop-products-heading fadeIn">
+        <div>
+            <p class="shop-section-en">
+                OUR PRODUCTS
+            </p>
+            <h2 class="shop-section-title">
+                商品一覧
+            </h2>
+        </div>
+    </div>
+
+    <div class="shop-product-grid">
+
+        <!-- 商品1 金ごま -->
+        <article class="shop-product-card fadeIn" data-category="ごま">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-kingoma.png" alt="金ごま">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">ごま</p>
+                    <h3>金ごま</h3>
+                    <p class="shop-product-description">
+                        香ばしく、豊かな風味が広がる国産金ごま。
+                        料理の仕上げや和え物にもおすすめです。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品2 黒ごま -->
+        <article class="shop-product-card fadeIn" data-category="ごま">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-kurogoma.png" alt="黒ごま">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">ごま</p>
+                    <h3>黒ごま</h3>
+                    <p class="shop-product-description">
+                        毎日の食卓に取り入れたい、国産黒ごま。
+                        香ばしい風味と自然な味わいを楽しめます。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品3 乾燥原木マイタケ -->
+        <article class="shop-product-card fadeIn" data-category="きのこ">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-maitake.png" alt="乾燥原木マイタケ">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">きのこ</p>
+                    <h3>乾燥原木マイタケ</h3>
+                    <p class="shop-product-description">
+                        原木栽培ならではの豊かな香りと味わい。
+                        乾燥させることで、旨みをぎゅっと凝縮しました。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品4 はぜかけ米 白米 -->
+        <article class="shop-product-card fadeIn" data-category="お米">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-kome.png" alt="はぜかけ米 白米">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">お米</p>
+                    <h3>はぜかけ米（白米）</h3>
+                    <p class="shop-product-description">
+                        筑北村の自然の中で、丁寧に育てたお米。
+                        昔ながらのはぜかけで、じっくり乾燥させました。
+                    </p>
+                    <small class="shop-product-price">¥3,240 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品5 はぜかけ米 玄米 -->
+        <article class="shop-product-card fadeIn" data-category="お米">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-genmai.png" alt="はぜかけ米 玄米">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">お米</p>
+                    <h3>はぜかけ米（玄米）</h3>
+                    <p class="shop-product-description">
+                        お米本来の風味や食感を楽しめる玄米。
+                        はぜかけで仕上げた、農園こだわりのお米です。
+                    </p>
+                    <small class="shop-product-price">¥3,240 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品6 ごま油 -->
+        <article class="shop-product-card fadeIn" data-category="ごま">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-gomaabura.png" alt="ごま油">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">ごま</p>
+                    <h3>ごま油</h3>
+                    <p class="shop-product-description">
+                        国産ごまの風味を丁寧に引き出したごま油。
+                        料理にひとさじ加えて、豊かな香りを楽しめます。
+                    </p>
+                    <small class="shop-product-price">¥2,160 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品7 味噌 -->
+        <article class="shop-product-card fadeIn" data-category="その他">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-miso.png" alt="味噌">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">その他</p>
+                    <h3>味噌</h3>
+                    <p class="shop-product-description">
+                        毎日の食卓に寄り添う、風味豊かな味噌。
+                        いつものお料理を、やさしい味わいに仕上げます。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品8 蜂蜜 -->
+        <article class="shop-product-card fadeIn" data-category="その他">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-honey.png" alt="蜂蜜">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">その他</p>
+                    <h3>蜂蜜</h3>
+                    <p class="shop-product-description">
+                        自然の恵みが詰まった、まろやかな甘さ。
+                        パンやヨーグルト、お菓子作りにもおすすめです。
+                    </p>
+                    <small class="shop-product-price">¥1,620 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品9 あまざけ -->
+        <article class="shop-product-card fadeIn" data-category="その他">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-amazake.png" alt="あまざけ">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">その他</p>
+                    <h3>あまざけ</h3>
+                    <p class="shop-product-description">
+                        お米の自然な甘みを生かした、やさしい味わい。
+                        そのままでも、温めてもおいしく楽しめます。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品10 乾燥舞茸 -->
+        <article class="shop-product-card fadeIn" data-category="きのこ">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-drymaitake.png" alt="乾燥舞茸">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">きのこ</p>
+                    <h3>乾燥舞茸</h3>
+                    <p class="shop-product-description">
+                        舞茸の豊かな香りと旨みを閉じ込めました。
+                        炊き込みご飯や汁物など、幅広い料理に使えます。
+                    </p>
+                    <small class="shop-product-price">¥1,080 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+        <!-- 商品11 旬の野菜セット -->
+        <article class="shop-product-card fadeIn" data-category="その他">
+            <a href="#" class="shop-product-link">
+                <div class="shop-product-image">
+                    <img src="./img/pd-yasaibox.png" alt="旬の野菜セット">
+                </div>
+                <div class="shop-product-info">
+                    <p class="shop-product-category">その他</p>
+                    <h3>旬の野菜セット</h3>
+                    <p class="shop-product-description">
+                        農園で採れた季節の野菜を詰め合わせました。
+                        その時期ならではの旬の味わいをお届けします。
+                    </p>
+                    <small class="shop-product-price">¥2,700 <span>（税込）</span></small>
+                </div>
+            </a>
+        </article>
+
+    </div>
+</section>
+
+      
+        <!-- 農園の紹介 -->
+        <section class="shop-about">
+
+            <div class="shop-about-inner">
+
+                <div class="shop-about-image fadeIn">
+                    <img src="./img/tagayasu.png" alt="くろすぐり農園の風景">
+                </div>
+
+                <div class="shop-about-text fadeIn">
+
+                    <p class="shop-section-en">
+                        ABOUT OUR FARM
+                    </p>
+
+                    <h2>
+                        自然と向き合い、<br>
+                        丁寧につくる。
+                    </h2>
+
+                    <p>
+                        長野県筑北村の豊かな自然のなかで、
+                        私たちは日々、食材と向き合っています。
+                    </p>
+
+                    <p>
+                        大量生産ではなく、一つひとつに手間をかけること。
+                        素材本来のおいしさを大切にすること。
+                    </p>
+
+                    <p>
+                        くろすぐり農園のものづくりについて、
+                        ぜひご覧ください。
+                    </p>
+
+                    <a href="./about.html" class="shop-about-button">
+                        農園について
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ショッピングガイド -->
+        <section class="shopping-guide">
+
+            <p class="shop-section-en fadeIn">
+                SHOPPING GUIDE
+            </p>
+
+            <h2 class="shop-section-title fadeIn">
+                お買い物ガイド
+            </h2>
+
+            <div class="guide-list">
+
+                <div class="guide-item fadeIn">
+                    <span class="guide-number">01</span>
+                    <h3>配送について</h3>
+                    <p>
+                        商品のお届け方法や送料については、
+                        ご注文時にご確認ください。
+                    </p>
+                </div>
+
+                <div class="guide-item fadeIn">
+                    <span class="guide-number">02</span>
+                    <h3>お支払いについて</h3>
+                    <p>
+                        ご利用いただけるお支払い方法については、
+                        ご注文時にご確認ください。
+                    </p>
+                </div>
+
+                <div class="guide-item fadeIn">
+                    <span class="guide-number">03</span>
+                    <h3>お問い合わせ</h3>
+                    <p>
+                        商品やご注文に関するご質問は、
+                        お問い合わせページよりご連絡ください。
+                    </p>
+                    <a href="./contact.html">
+                        お問い合わせはこちら →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-logo fadeIn">
+                <img src="./img/logo-nouen-bgc.png" alt="くろすぐり農園 ロゴ" width="100">
+            </div>
+
+            <p class="footer-address fadeIn">
+                〒399-7501 長野県筑北村くろすぐり農園1-2-3<br>
+                TEL: 67-8901-2345
+            </p>
+
+            <div class="footer-logo-links fadeIn">
+                <a href="./store.html">
+                    <img src="./img/cartlogo2.png" alt="オンラインショップ">
+                </a>
+                <a href="./store.html">
+                    <img src="./img/Instagram_Glyph_White.png" alt="Instagram">
+                </a>
+                <a href="./store.html">
+                    <img src="./img/Facebook_Logo_Secondary.png" alt="Facebook">
+                </a>
+            </div>
+
+            <div class="footer-links fadeIn">
+                <a href="./contact.html">お問い合わせ</a>
+                <a href="#">特定商取引法に基づく表記</a>
+            </div>
+
+            <p class="copyright">
+                &copy; KUROSUGURI FARM All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="./script.js"></script>
+
+</body>
+</html>
